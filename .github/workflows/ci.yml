@@ -20,3 +20,4 @@ jobs:
             *.cache-from=type=gha
             *.cache-to=type=gha,mode=max
       - run: scripts/test.sh integration
+      - run: scripts/test-batch.sh

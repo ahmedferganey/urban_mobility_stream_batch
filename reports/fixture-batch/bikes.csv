@@ -1,0 +1,3 @@
+rideable_type,member_casual,trips,mean_minutes,median_minutes,mean_km,p90_minutes
+classic_bike,casual,2,40.0,20.0,19.999999999999996,60.0
+electric_bike,member,2,720.5,1.0,0.0,1440.0

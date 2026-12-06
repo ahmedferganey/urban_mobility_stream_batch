@@ -1,0 +1,4 @@
+start_station_id,end_station_id,count,departures,origin_rank,rank
+A,B,2,2,1,1
+B,B,1,2,2,1
+B,C,1,2,2,2

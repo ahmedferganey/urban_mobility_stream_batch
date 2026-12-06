@@ -1,0 +1,15 @@
+Found 10 items
+drwxr-xr-x   - batch supergroup          0 2026-12-06 16:07 /bike/runs/fixture-batch/batch/bikes
+drwxr-xr-x   - batch supergroup          0 2026-12-06 16:06 /bike/runs/fixture-batch/batch/clean
+drwxr-xr-x   - batch supergroup          0 2026-12-06 16:06 /bike/runs/fixture-batch/batch/daily
+drwxr-xr-x   - batch supergroup          0 2026-12-06 16:07 /bike/runs/fixture-batch/batch/demand
+drwxr-xr-x   - batch supergroup          0 2026-12-06 16:07 /bike/runs/fixture-batch/batch/destinations
+drwxr-xr-x   - batch supergroup          0 2026-12-06 16:06 /bike/runs/fixture-batch/batch/drains
+drwxr-xr-x   - batch supergroup          0 2026-12-06 16:07 /bike/runs/fixture-batch/batch/fills
+drwxr-xr-x   - batch supergroup          0 2026-12-06 16:07 /bike/runs/fixture-batch/batch/peaks
+drwxr-xr-x   - batch supergroup          0 2026-12-06 16:06 /bike/runs/fixture-batch/batch/quality
+drwxr-xr-x   - batch supergroup          0 2026-12-06 16:07 /bike/runs/fixture-batch/batch/routes
+Found 3 items
+-rw-r--r--   3 batch supergroup          0 2026-12-06 16:06 /bike/runs/fixture-batch/batch/clean/_SUCCESS
+drwxr-xr-x   - batch supergroup          0 2026-12-06 16:06 /bike/runs/fixture-batch/batch/clean/trip_date=2025-07-08
+drwxr-xr-x   - batch supergroup          0 2026-12-06 16:06 /bike/runs/fixture-batch/batch/clean/trip_date=2025-07-12

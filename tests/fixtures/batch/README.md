@@ -1,0 +1,5 @@
+The fixture contains four valid trips and five rejected trips. Both electric rides start at A at 08:00 or 08:15 on Tuesday. Their durations are 1 and 1,440 minutes, giving a mean of 720.5, a lower median of 1 and a 90th percentile of 1,440. Both end at B. The second arrives the next day.
+
+The Saturday casual rides start at B at 09:00 and 23:50. Their durations are 60 and 20 minutes. The equatorial longitude difference for the 60-minute ride corresponds to 40 km at radius 6,371 km (within floating point precision). The other ride ends at C on Sunday. The mean endpoint distance is 20 km. The two departure hours tie, so 09:00 is the reported peak.
+
+The four rides produce station totals of −2 at A, +1 at B and +1 at C. Average each over 212 days. Each of the five remaining rides fails a different first rule. The trip with a blank station also lacks a coordinate. Its two independent failures account for the difference between six failed predicates and five excluded rows. The March timestamp falls in the New York spring-forward gap.

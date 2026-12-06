@@ -32,17 +32,17 @@ Complete shared contracts before story work. Run all checks through Compose.
 
 P1. Independently verify A1–A6 on hand-calculated trips. Two A→B rides produce daily −2/+2, count two and an 08:00 member peak.
 
-- [ ] T015 [US1] Create raw and expected batch fixtures in tests/fixtures/batch/ covering overlapping rejection rules, boundary durations/speed, one-sided stations, midnight, ties, zero days and category gaps.
-- [ ] T016 [US1] Write batch acceptance tests in tests/integration/test_batch.py against the fixture expectations before implementing A1–A6.
-- [ ] T017 [US1] Implement restartable verified archive acquisition and CSV-part inventory in src/batch/ingest.py for DATA-01/DATA-02, including coverage, logical byte cap, checksums, parsed counts and instructor conflict evidence.
-- [ ] T018 [US1] Expose container ingestion in scripts/ingest.sh with fixture/assignment selection and verified original-byte HDFS publication.
-- [ ] T019 [US1] Implement explicit raw schema, derived features, independent and exclusive rejection counts and date-partitioned clean Parquet in src/batch/clean.py for A1.
-- [ ] T020 [P] [US1] Implement full outer station/day flow and deterministic 212-day drain/fill averages in src/batch/station_flow.py for A2.
-- [ ] T021 [P] [US1] Implement zero-filled member/casual pivot and four peak groups in src/batch/demand.py for A3.
-- [ ] T022 [P] [US1] Implement overall top-20 routes and window-ranked top-three destinations for the busiest 50 origins in src/batch/routes.py for A4.
-- [ ] T023 [P] [US1] Implement observed category comparisons with fixed approximate-quantile accuracy in src/batch/bike_types.py for A5.
-- [ ] T024 [US1] Wire distributed execution and per-table HDFS publication in src/batch/job.py and scripts/batch.sh, with small CSV exports and manifest lineage for A6.
-- [ ] T025 [US1] Run batch acceptance through scripts/batch.sh and retain matching expected/actual tables and quality accounting in reports/fixture-batch/.
+- [X] T015 [US1] Create raw and expected batch fixtures in tests/fixtures/batch/ covering overlapping rejection rules, boundary durations/speed, one-sided stations, midnight, ties, zero days and category gaps.
+- [X] T016 [US1] Write batch acceptance tests in tests/integration/test_batch.py against the fixture expectations before implementing A1–A6.
+- [X] T017 [US1] Implement restartable verified archive acquisition and CSV-part inventory in src/batch/ingest.py for DATA-01/DATA-02, including coverage, logical byte cap, checksums, parsed counts and instructor conflict evidence.
+- [X] T018 [US1] Expose container ingestion in scripts/ingest.sh with fixture/assignment selection and verified original-byte HDFS publication.
+- [X] T019 [US1] Implement explicit raw schema, derived features, independent and exclusive rejection counts and date-partitioned clean Parquet in src/batch/clean.py for A1.
+- [X] T020 [P] [US1] Implement full outer station/day flow and deterministic 212-day drain/fill averages in src/batch/station_flow.py for A2.
+- [X] T021 [P] [US1] Implement zero-filled member/casual pivot and four peak groups in src/batch/demand.py for A3.
+- [X] T022 [P] [US1] Implement overall top-20 routes and window-ranked top-three destinations for the busiest 50 origins in src/batch/routes.py for A4.
+- [X] T023 [P] [US1] Implement observed category comparisons with fixed approximate-quantile accuracy in src/batch/bike_types.py for A5.
+- [X] T024 [US1] Wire distributed execution and per-table HDFS publication in src/batch/job.py and scripts/batch.sh, with small CSV exports and manifest lineage for A6.
+- [X] T025 [US1] Run batch acceptance through scripts/batch.sh and retain matching expected/actual tables and quality accounting in reports/fixture-batch/.
 
 ## Phase 4 — Replay and station monitoring
 
