@@ -1,0 +1,7 @@
+{
+  "replay": {"week_start":"2025-07-07","speedup":60.0,"partitions":1},
+  "time": {"source_timezone":"America/New_York"},
+  "reconciliation": {"local_date":"2025-07-08"},
+  "stream": {"watermark_seconds":30,"demand_window_minutes":15,"demand_slide_minutes":5,"netflow_window_minutes":30,"drain_threshold":-10,"recovery_threshold":0,"overdue_minutes":120,"checkpoint_interval_ms":10000},
+  "dataset": {"max_raw_bytes":5000000000}
+}

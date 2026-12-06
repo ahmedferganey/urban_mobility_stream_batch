@@ -1,0 +1,22 @@
+name: Foundation fixtures
+on: [push, pull_request]
+jobs:
+  fixtures:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: docker/setup-buildx-action@v3
+      - uses: docker/bake-action@v6
+        with:
+          files: compose.yaml
+          targets: |
+            namenode
+            spark-master
+            kafka
+            flink-jobmanager
+            jobs
+          load: true
+          set: |
+            *.cache-from=type=gha
+            *.cache-to=type=gha,mode=max
+      - run: scripts/test.sh integration

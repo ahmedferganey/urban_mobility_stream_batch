@@ -1,0 +1,13 @@
+test_atomic_writers (test_common.FoundationTests.test_atomic_writers) ... ok
+test_failed_stage_can_retry (test_common.FoundationTests.test_failed_stage_can_retry) ... ok
+test_identity (test_common.FoundationTests.test_identity) ... ok
+test_kafka_station_key (test_common.FoundationTests.test_kafka_station_key) ... ok
+test_pass_isolation (test_common.FoundationTests.test_pass_isolation) ... ok
+test_publication (test_common.FoundationTests.test_publication) ... ok
+test_settings (test_common.FoundationTests.test_settings) ... ok
+test_time (test_common.FoundationTests.test_time) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.080s
+
+OK

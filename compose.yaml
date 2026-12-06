@@ -1,0 +1,76 @@
+name: urban-mobility
+x-spark: &spark
+  build: {context: ., dockerfile: docker/spark.Dockerfile, args: {BASE_IMAGE: "apache/spark:3.5.3-scala2.12-java11-python3-ubuntu@sha256:d0f5d63bfbbffdbec08debb4911554ba671a2fa7398374db8db314d80328f576"}}
+  image: mobility-spark:3.5.3
+  volumes: ["./:/workspace:ro"]
+x-flink: &flink
+  build: {context: ., dockerfile: docker/flink.Dockerfile, args: {BASE_IMAGE: "flink:1.20.0-scala_2.12-java11@sha256:a6791f80748cd11763407fc57189a7678177661dcac1f85d8450942aaa89b549"}}
+  image: mobility-flink:1.20.0
+  environment:
+    FLINK_PROPERTIES: |
+      jobmanager.rpc.address: flink-jobmanager
+      taskmanager.numberOfTaskSlots: 2
+      state.checkpoints.dir: file:///opt/flink/checkpoints
+  volumes: ["checkpoints:/opt/flink/checkpoints", "./:/workspace:ro"]
+services:
+  namenode:
+    build: {context: ., dockerfile: docker/hadoop.Dockerfile, args: {BASE_IMAGE: "apache/hadoop:3.3.6@sha256:62a22627f35a1bbf29c721192c02fe311c93749cc43d51df01792b2ac40ff144"}}
+    image: mobility-hadoop:3.3.6
+    command: [namenode]
+    volumes: ["name:/store/name"]
+    ports: ["127.0.0.1:9870:9870"]
+    cpus: "${NAMENODE_CPUS:-2}"
+    mem_limit: "${NAMENODE_MEMORY:-2g}"
+  datanode:
+    image: mobility-hadoop:3.3.6
+    command: [datanode]
+    volumes: ["blocks:/store/data"]
+    depends_on: [namenode]
+    cpus: "${DATANODE_CPUS:-2}"
+    mem_limit: "${DATANODE_MEMORY:-2g}"
+  spark-master:
+    <<: *spark
+    command: [/opt/spark/bin/spark-class, org.apache.spark.deploy.master.Master, --host, spark-master]
+    ports: ["127.0.0.1:8080:8080"]
+    cpus: "${SPARK_MASTER_CPUS:-2}"
+    mem_limit: "${SPARK_MASTER_MEMORY:-1g}"
+  spark-worker:
+    <<: *spark
+    command: [/opt/spark/bin/spark-class, org.apache.spark.deploy.worker.Worker, --cores, "2", --memory, 2g, spark://spark-master:7077]
+    ports: ["127.0.0.1:8082:8081"]
+    cpus: "${SPARK_WORKER_CPUS:-2}"
+    mem_limit: "${SPARK_WORKER_MEMORY:-3g}"
+  kafka:
+    build: {context: ., dockerfile: docker/kafka.Dockerfile, args: {BASE_IMAGE: "apache/kafka:3.9.0@sha256:fbc7d7c428e3755cf36518d4976596002477e4c052d1f80b5b9eafd06d0fff2f"}}
+    volumes: ["broker:/var/lib/kafka/data"]
+    environment:
+      KAFKA_NODE_ID: "1"
+      KAFKA_PROCESS_ROLES: broker,controller
+      KAFKA_LISTENERS: PLAINTEXT://:9092,CONTROLLER://:9093
+      KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://kafka:9092
+      KAFKA_CONTROLLER_LISTENER_NAMES: CONTROLLER
+      KAFKA_CONTROLLER_QUORUM_VOTERS: 1@kafka:9093
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: "1"
+      KAFKA_LOG_DIRS: /var/lib/kafka/data
+    cpus: "${KAFKA_CPUS:-2}"
+    mem_limit: "${KAFKA_MEMORY:-2g}"
+  flink-jobmanager:
+    <<: *flink
+    command: jobmanager
+    ports: ["127.0.0.1:8081:8081"]
+    cpus: "${FLINK_JOBMANAGER_CPUS:-2}"
+    mem_limit: "${FLINK_JOBMANAGER_MEMORY:-2g}"
+  flink-taskmanager:
+    <<: *flink
+    command: taskmanager
+    cpus: "${FLINK_TASKMANAGER_CPUS:-2}"
+    mem_limit: "${FLINK_TASKMANAGER_MEMORY:-3g}"
+  jobs:
+    build: {context: ., dockerfile: docker/jobs.Dockerfile, args: {BASE_IMAGE: "python:3.10-slim-bookworm@sha256:5be5aaecb962a41567bc8041f1e9e3432cb085b037fe057f9a562630b2e4b370"}}
+    profiles: [jobs]
+    volumes: ["./:/workspace:ro"]
+volumes:
+  name:
+  blocks:
+  broker:
+  checkpoints:

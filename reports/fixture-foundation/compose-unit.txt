@@ -1,0 +1,15 @@
+ Container urban-mobility-jobs-run-6d0bc86be924 Creating 
+ Container urban-mobility-jobs-run-6d0bc86be924 Created 
+test_atomic_writers (test_common.FoundationTests) ... ok
+test_failed_stage_can_retry (test_common.FoundationTests) ... ok
+test_identity (test_common.FoundationTests) ... ok
+test_kafka_station_key (test_common.FoundationTests) ... ok
+test_pass_isolation (test_common.FoundationTests) ... ok
+test_publication (test_common.FoundationTests) ... ok
+test_settings (test_common.FoundationTests) ... ok
+test_time (test_common.FoundationTests) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.175s
+
+OK
