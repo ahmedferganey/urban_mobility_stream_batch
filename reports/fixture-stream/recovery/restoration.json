@@ -1,0 +1,36 @@
+{
+  "before_watermark": [
+    {
+      "id": "currentInputWatermark",
+      "value": "1752448050000"
+    }
+  ],
+  "completed": {
+    "className": "completed",
+    "id": 3,
+    "status": "COMPLETED",
+    "is_savepoint": false,
+    "savepointFormat": null,
+    "trigger_timestamp": 1796661431154,
+    "latest_ack_timestamp": 1796661431195,
+    "checkpointed_size": 41321,
+    "state_size": 41321,
+    "end_to_end_duration": 41,
+    "alignment_buffered": 0,
+    "processed_data": 0,
+    "persisted_data": 0,
+    "num_subtasks": 7,
+    "num_acknowledged_subtasks": 7,
+    "checkpoint_type": "CHECKPOINT",
+    "tasks": {},
+    "external_path": "file:/opt/flink/checkpoints/e31347f62c4ef1acba9dd861adec0386/chk-3",
+    "discarded": false
+  },
+  "restored": {
+    "id": 3,
+    "restore_timestamp": 1796661496719,
+    "is_savepoint": false,
+    "external_path": "file:/opt/flink/checkpoints/e31347f62c4ef1acba9dd861adec0386/chk-3"
+  },
+  "live_job": "e31347f62c4ef1acba9dd861adec0386"
+}

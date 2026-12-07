@@ -48,20 +48,20 @@ P1. Independently verify A1–A6 on hand-calculated trips. Two A→B rides produ
 
 P1. Independently verify event order, exact sliding boundaries, suppression, deadlines and checkpoint recovery on Kafka/PyFlink.
 
-- [ ] T026 [US2] Create replay and alert fixtures in tests/fixtures/stream/ with six stations, spillover ends, simultaneous deltas, expired arrivals/departures and 119/120/121-minute rides.
-- [ ] T027 [US2] Write replay assertions in tests/integration/test_replay.py for global order, station keys, two acknowledgments per ride, offsets and speed independence.
-- [ ] T028 [US2] Write real operator assertions in tests/integration/test_stream.py for late/idle input, top-five completeness, end-before-start, exact deadlines, duplicate suppression and final watermark completion.
-- [ ] T029 [US2] Implement cleaned-week selection and distributed sorted event export in src/batch/replay_export.py, preserving both events and all spillover ends.
-- [ ] T030 [US2] Implement bounded-memory sorted merge, deterministic pacing and acknowledged Kafka sends in src/replay/producer.py and scripts/replay.sh with isolated interrupted-run handling.
-- [ ] T031 [US2] Implement metadata-aware Kafka decoding and audit in src/stream/source.py, retaining key, partition and offset with payload validation and explicit watermark lateness handling.
-- [ ] T032 [US2] Implement live and exact-offset bounded modes in src/stream/job.py and scripts/stream.sh with stable operator IDs, persistent checkpoints and separate pass identities.
-- [ ] T033 [P] [US2] Implement all-station sliding departure windows and complete-window top-five ranking in src/stream/demand.py for B2.
-- [ ] T034 [P] [US2] Implement timestamp-bucket net flow, event-time expiry and suppression/rearming in src/stream/drain.py for B3.
-- [ ] T035 [P] [US2] Implement ride pairing, event-time deadlines, late-end cleanup and bounded duplicate markers in src/stream/overdue.py for B4.
-- [ ] T036 [US2] Implement durable keyed sinks and bounded export readback in src/stream/sinks.py for B5, rejecting conflicting logical duplicates.
-- [ ] T037 [US2] Wire source, all operators, sinks and completion manifests in src/stream/job.py and exercise both stream modes via scripts/stream.sh.
-- [ ] T038 [US2] Add and run TaskManager checkpoint restoration against an uninterrupted control in tests/integration/test_stream_recovery.py.
-- [ ] T039 [US2] Run all replay/window/alert acceptance fixtures and preserve exact outputs and offset completeness in reports/fixture-stream/.
+- [X] T026 [US2] Create replay and alert fixtures in tests/fixtures/stream/ with six stations, spillover ends, simultaneous deltas, expired arrivals/departures and 119/120/121-minute rides.
+- [X] T027 [US2] Write replay assertions in tests/integration/test_replay.py for global order, station keys, two acknowledgments per ride, offsets and speed independence.
+- [X] T028 [US2] Write real operator assertions in tests/integration/test_stream.py for late/idle input, top-five completeness, end-before-start, exact deadlines, duplicate suppression and final watermark completion.
+- [X] T029 [US2] Implement cleaned-week selection and distributed sorted event export in src/batch/replay_export.py, preserving both events and all spillover ends.
+- [X] T030 [US2] Implement bounded-memory sorted merge, deterministic pacing and acknowledged Kafka sends in src/replay/producer.py and scripts/replay.sh with isolated interrupted-run handling.
+- [X] T031 [US2] Implement metadata-aware Kafka decoding and audit in src/stream/source.py, retaining key, partition and offset with payload validation and explicit watermark lateness handling.
+- [X] T032 [US2] Implement live and exact-offset bounded modes in src/stream/job.py and scripts/stream.sh with stable operator IDs, persistent checkpoints and separate pass identities.
+- [X] T033 [P] [US2] Implement all-station sliding departure windows and complete-window top-five ranking in src/stream/demand.py for B2.
+- [X] T034 [P] [US2] Implement timestamp-bucket net flow, event-time expiry and suppression/rearming in src/stream/drain.py for B3.
+- [X] T035 [P] [US2] Implement ride pairing, event-time deadlines, late-end cleanup and bounded duplicate markers in src/stream/overdue.py for B4.
+- [X] T036 [US2] Implement durable keyed sinks and bounded export readback in src/stream/sinks.py for B5, rejecting conflicting logical duplicates.
+- [X] T037 [US2] Wire source, all operators, sinks and completion manifests in src/stream/job.py and exercise both stream modes via scripts/stream.sh.
+- [X] T038 [US2] Add and run TaskManager checkpoint restoration against an uninterrupted control in tests/integration/test_stream_recovery.py.
+- [X] T039 [US2] Run all replay/window/alert acceptance fixtures and preserve exact outputs and offset completeness in reports/fixture-stream/.
 
 ## Phase 5 — Daily agreement
 

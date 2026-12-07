@@ -1,0 +1,98 @@
+[
+  {
+    "partition": 0,
+    "offset": 171,
+    "key": "A",
+    "value": {
+      "ride_id": "a",
+      "rideable_type": "classic_bike",
+      "member_casual": "member",
+      "station_id": "A",
+      "event_time": "2025-07-14T03:58:00.000000Z",
+      "event_type": "TRIP_START",
+      "schema_version": 1,
+      "run_id": "fixture-cohort-02-unpaced",
+      "event_id": "a:TRIP_START"
+    }
+  },
+  {
+    "partition": 0,
+    "offset": 172,
+    "key": "C",
+    "value": {
+      "ride_id": "b",
+      "rideable_type": "classic_bike",
+      "member_casual": "member",
+      "station_id": "C",
+      "event_time": "2025-07-14T03:58:00.000000Z",
+      "event_type": "TRIP_START",
+      "schema_version": 1,
+      "run_id": "fixture-cohort-02-unpaced",
+      "event_id": "b:TRIP_START"
+    }
+  },
+  {
+    "partition": 0,
+    "offset": 173,
+    "key": "E",
+    "value": {
+      "ride_id": "c",
+      "rideable_type": "classic_bike",
+      "member_casual": "member",
+      "station_id": "E",
+      "event_time": "2025-07-14T03:59:00.000000Z",
+      "event_type": "TRIP_START",
+      "schema_version": 1,
+      "run_id": "fixture-cohort-02-unpaced",
+      "event_id": "c:TRIP_START"
+    }
+  },
+  {
+    "partition": 0,
+    "offset": 174,
+    "key": "D",
+    "value": {
+      "ride_id": "b",
+      "rideable_type": "classic_bike",
+      "member_casual": "member",
+      "station_id": "D",
+      "event_time": "2025-07-14T03:59:00.000000Z",
+      "event_type": "TRIP_END",
+      "schema_version": 1,
+      "run_id": "fixture-cohort-02-unpaced",
+      "event_id": "b:TRIP_END"
+    }
+  },
+  {
+    "partition": 0,
+    "offset": 175,
+    "key": "F",
+    "value": {
+      "ride_id": "c",
+      "rideable_type": "classic_bike",
+      "member_casual": "member",
+      "station_id": "F",
+      "event_time": "2025-07-14T04:00:00.000000Z",
+      "event_type": "TRIP_END",
+      "schema_version": 1,
+      "run_id": "fixture-cohort-02-unpaced",
+      "event_id": "c:TRIP_END"
+    }
+  },
+  {
+    "partition": 0,
+    "offset": 176,
+    "key": "B",
+    "value": {
+      "ride_id": "a",
+      "rideable_type": "classic_bike",
+      "member_casual": "member",
+      "station_id": "B",
+      "event_time": "2025-07-14T04:03:00.000000Z",
+      "event_type": "TRIP_END",
+      "schema_version": 1,
+      "run_id": "fixture-cohort-02-unpaced",
+      "event_id": "a:TRIP_END"
+    }
+  }
+]

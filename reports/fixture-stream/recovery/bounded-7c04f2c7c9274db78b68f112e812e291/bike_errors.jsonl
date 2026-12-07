@@ -1,0 +1,1 @@
+{"event_id": "bad:TRIP_END", "offset": 48, "partition": 0, "pass_id": "bounded-7c04f2c7c9274db78b68f112e812e291", "reason": "Kafka key disagrees with event station", "run_id": "fixture-stream-05", "schema_version": 1, "source_key_hex": "77726f6e67", "stage": "ingress", "watermark": -9223372036854775808}

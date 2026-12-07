@@ -1,3 +1,6 @@
+import json
+
+
 def identity(record, kind):
     fields = {
         "event": ("ride_id", "event_type"),
@@ -41,3 +44,11 @@ def validate_event(record, station_key):
     if stamp.utcoffset() != timedelta(0):
         raise ValueError("event_time must specify UTC")
     return key
+
+
+def output_key(topic, value):
+    if topic == "bike_errors":
+        parts = ("error", value["run_id"], value["pass_id"], value["partition"], value["offset"])
+    else:
+        parts = identity(value, "alert" if topic == "bike_alerts" else "window")
+    return json.dumps(parts, separators=(",", ":"))

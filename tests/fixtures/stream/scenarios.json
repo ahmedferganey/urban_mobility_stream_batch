@@ -1,0 +1,6 @@
+{
+  "demand": {"departures":{"A":11,"B":5,"C":4,"D":3,"E":2,"F":1},"top5":["A","B","C","D","E"]},
+  "overdue": {"timely_minutes":[119,120],"late_minutes":[121],"missing":["A0"]},
+  "drain":{"threshold":-10,"station":"A","episodes":2},
+  "recovery":{"station":"A","before_checkpoint":10,"after_checkpoint":1,"expected_alerts":1}
+}

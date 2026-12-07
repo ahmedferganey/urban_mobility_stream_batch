@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 cd "$(dirname "$0")/.."
-if [[ "${MOBILITY_USE_BUILT_IMAGES:-0}" != 1 ]]; then docker compose build namenode spark-master flink-jobmanager kafka; fi
+if [[ "${MOBILITY_USE_BUILT_IMAGES:-0}" != 1 ]]; then docker compose build namenode spark-master flink-jobmanager kafka jobs; fi
 docker compose up -d --no-build
 for ((i=0; i<90; i++)); do
   if docker compose exec -T namenode hdfs dfsadmin -fs hdfs://namenode:9000 -report | grep 'Live datanodes (1)' >/dev/null &&

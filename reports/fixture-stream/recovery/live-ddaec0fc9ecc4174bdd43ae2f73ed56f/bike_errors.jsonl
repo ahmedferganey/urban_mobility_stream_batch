@@ -1,0 +1,2 @@
+{"event_id": "bad:TRIP_END", "offset": 48, "partition": 0, "pass_id": "live-ddaec0fc9ecc4174bdd43ae2f73ed56f", "reason": "Kafka key disagrees with event station", "run_id": "fixture-stream-05", "schema_version": 1, "source_key_hex": "77726f6e67", "stage": "ingress", "watermark": -9223372036854775808}
+{"event_id": "late:TRIP_START", "offset": 78, "partition": 0, "pass_id": "live-ddaec0fc9ecc4174bdd43ae2f73ed56f", "reason": "late", "run_id": "fixture-stream-05", "schema_version": 1, "source_key_hex": "51", "stage": "ingress", "watermark": 1752458970000}

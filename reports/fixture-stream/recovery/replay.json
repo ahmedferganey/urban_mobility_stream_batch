@@ -1,0 +1,1 @@
+{"batch_run_id": "fixture-batch", "checksums": {}, "dataset": "fault-injection", "input_topic": "bike_events-fixture-stream-05", "revision": "86591ba11ea625a6907d60a0bc2d7897b27b84f3", "run_id": "fixture-stream-05", "settings": {}, "stage": "replay", "start": {"0": 0, "1": 0}, "stop": {"0": 78, "1": 0}}

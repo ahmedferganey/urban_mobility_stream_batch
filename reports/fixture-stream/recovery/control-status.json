@@ -1,0 +1,11 @@
+{
+  "job_id": "e08e0b14268ce9bcdf5027e82b9a0647",
+  "state": "FINISHED",
+  "checkpoints": {
+    "restored": 0,
+    "total": 4,
+    "in_progress": 0,
+    "completed": 2,
+    "failed": 2
+  }
+}
