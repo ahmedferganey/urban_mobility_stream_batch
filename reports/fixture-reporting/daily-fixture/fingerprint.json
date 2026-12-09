@@ -1,0 +1,199 @@
+{
+  "provenance": {
+    "declared_compose_images": [
+      "apache/hadoop:3.3.6@sha256:62a22627f35a1bbf29c721192c02fe311c93749cc43d51df01792b2ac40ff144",
+      "apache/kafka:3.9.0@sha256:fbc7d7c428e3755cf36518d4976596002477e4c052d1f80b5b9eafd06d0fff2f",
+      "apache/spark:3.5.3-scala2.12-java11-python3-ubuntu@sha256:d0f5d63bfbbffdbec08debb4911554ba671a2fa7398374db8db314d80328f576",
+      "flink:1.20.0-scala_2.12-java11@sha256:a6791f80748cd11763407fc57189a7678177661dcac1f85d8450942aaa89b549",
+      "python:3.10-slim-bookworm@sha256:5be5aaecb962a41567bc8041f1e9e3432cb085b037fe057f9a562630b2e4b370"
+    ],
+    "stages": {
+      "batch": {
+        "revision": "94e86b76d3009a0c61e8b201f4ab102cb22a004d",
+        "settings": {},
+        "checksums": {
+          "cohort.csv": "2dffb45d0ecba4b365ef19ac67353d79ddca86a63c1941f0751fe46e8b37c5af"
+        }
+      },
+      "replay": {
+        "revision": "94e86b76d3009a0c61e8b201f4ab102cb22a004d",
+        "settings": {
+          "speedup": 60.0,
+          "unpaced": true
+        },
+        "checksums": {
+          "cohort.csv": "2dffb45d0ecba4b365ef19ac67353d79ddca86a63c1941f0751fe46e8b37c5af"
+        },
+        "start": {
+          "0": 220
+        },
+        "stop": {
+          "0": 262
+        }
+      },
+      "bounded": {
+        "revision": "94e86b76d3009a0c61e8b201f4ab102cb22a004d",
+        "settings": {
+          "checkpoint_interval_ms": 10000,
+          "demand_slide_minutes": 5,
+          "demand_window_minutes": 15,
+          "drain_threshold": -10,
+          "netflow_window_minutes": 30,
+          "overdue_minutes": 120,
+          "recovery_threshold": 0,
+          "watermark_seconds": 30
+        },
+        "checksums": {
+          "cohort.csv": "2dffb45d0ecba4b365ef19ac67353d79ddca86a63c1941f0751fe46e8b37c5af"
+        },
+        "job_id": "563bdfd908d8400f79eb97b3b345b0de",
+        "start": {
+          "0": 220
+        },
+        "stop": {
+          "0": 262
+        },
+        "output_start": {
+          "bike_alerts": {
+            "0": 12
+          },
+          "bike_errors": {
+            "0": 5
+          },
+          "station_demand": {
+            "0": 126
+          },
+          "station_demand_top5": {
+            "0": 110
+          }
+        },
+        "output_stop": {
+          "bike_alerts": {
+            "0": 12
+          },
+          "bike_errors": {
+            "0": 5
+          },
+          "station_demand": {
+            "0": 144
+          },
+          "station_demand_top5": {
+            "0": 125
+          }
+        }
+      }
+    }
+  },
+  "dataset": "fixture",
+  "run_id": "c1-july08-complete",
+  "batch_run_id": "c1-july08-batch",
+  "pass_id": "bounded-bb2ab47e2b944ef18ee58feabde8973e",
+  "fields": {
+    "raw_bytes": {
+      "status": "NOT_RUN",
+      "value": null,
+      "units": "bytes",
+      "sources": [],
+      "run_id": "c1-july08-batch",
+      "pass_id": null
+    },
+    "raw_rows": {
+      "status": "NOT_RUN",
+      "value": null,
+      "units": "rows",
+      "sources": [],
+      "run_id": "c1-july08-batch",
+      "pass_id": null
+    },
+    "kept_rows": {
+      "status": "NOT_RUN",
+      "value": null,
+      "units": "rows",
+      "sources": [],
+      "run_id": "c1-july08-batch",
+      "pass_id": null
+    },
+    "distinct_start_stations": {
+      "status": "NOT_RUN",
+      "value": null,
+      "units": "stations",
+      "sources": [],
+      "run_id": "c1-july08-batch",
+      "pass_id": null
+    },
+    "first_drain_station": {
+      "status": "NOT_RUN",
+      "value": null,
+      "units": "station ID",
+      "sources": [],
+      "run_id": "c1-july08-batch",
+      "pass_id": null
+    },
+    "busiest_route": {
+      "status": "NOT_RUN",
+      "value": null,
+      "units": "station IDs and trips",
+      "sources": [],
+      "run_id": "c1-july08-batch",
+      "pass_id": null
+    },
+    "electric_member_p90": {
+      "status": "NOT_RUN",
+      "value": null,
+      "units": "minutes",
+      "sources": [],
+      "run_id": "c1-july08-batch",
+      "pass_id": null
+    },
+    "replay_week": {
+      "status": "MEASURED",
+      "value": {
+        "week_start": "2025-07-07",
+        "week_end_exclusive": "2025-07-14",
+        "acknowledged": 42
+      },
+      "units": "local dates and events",
+      "sources": [
+        "c1-july08-complete/replay.json"
+      ],
+      "run_id": "c1-july08-complete",
+      "pass_id": null
+    },
+    "drain_alerts": {
+      "status": "MEASURED",
+      "value": 0,
+      "units": "alerts",
+      "sources": [
+        "c1-july08-complete/bounded-bb2ab47e2b944ef18ee58feabde8973e.json",
+        "c1-july08-complete/bounded-bb2ab47e2b944ef18ee58feabde8973e/bike_alerts.jsonl"
+      ],
+      "run_id": "c1-july08-complete",
+      "pass_id": "bounded-bb2ab47e2b944ef18ee58feabde8973e"
+    },
+    "overdue_alerts": {
+      "status": "MEASURED",
+      "value": 0,
+      "units": "alerts",
+      "sources": [
+        "c1-july08-complete/bounded-bb2ab47e2b944ef18ee58feabde8973e.json",
+        "c1-july08-complete/bounded-bb2ab47e2b944ef18ee58feabde8973e/bike_alerts.jsonl"
+      ],
+      "run_id": "c1-july08-complete",
+      "pass_id": "bounded-bb2ab47e2b944ef18ee58feabde8973e"
+    },
+    "comparison": {
+      "status": "MEASURED",
+      "value": {
+        "local_date": "2025-07-08",
+        "percentage": 100.0
+      },
+      "units": "local date and percent",
+      "sources": [
+        "c1-july08-complete/bounded-bb2ab47e2b944ef18ee58feabde8973e/reconcile-2025-07-08/summary.json",
+        "c1-july08-complete/bounded-bb2ab47e2b944ef18ee58feabde8973e/reconcile-2025-07-08/stations.csv"
+      ],
+      "run_id": "c1-july08-complete",
+      "pass_id": "bounded-bb2ab47e2b944ef18ee58feabde8973e"
+    }
+  }
+}

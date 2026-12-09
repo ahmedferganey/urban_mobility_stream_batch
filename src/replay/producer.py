@@ -3,7 +3,7 @@ import gzip
 import json
 import os
 import time
-from datetime import date, datetime, timedelta
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from kafka import KafkaProducer
 from kafka.metrics.stats import Total
@@ -82,6 +82,7 @@ def send(events, run_id, meta, speed, unpaced, root):
                 "replay",
                 dict(
                     meta,
+                    completed_at=datetime.now(timezone.utc).isoformat(),
                     revision=os.environ["BATCH_REVISION"],
                     settings=dict(speedup=speed, unpaced=unpaced),
                     checksums=meta.get("checksums", {}),

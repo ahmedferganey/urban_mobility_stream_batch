@@ -1,0 +1,32 @@
+{
+  "run_id": "c1-july08-complete",
+  "pass_id": "bounded-bb2ab47e2b944ef18ee58feabde8973e",
+  "batch_run_id": "c1-july08-batch",
+  "dataset": "fixture",
+  "local_date": "2025-07-08",
+  "timezone": "America/New_York",
+  "start_utc": "2025-07-08T04:00:00+00:00",
+  "end_utc": "2025-07-09T04:00:00+00:00",
+  "window_minutes": 15,
+  "slide_minutes": 5,
+  "intervals": 96,
+  "units": "departures",
+  "compared": 6,
+  "matched": 6,
+  "exact_percentage": 100.0,
+  "batch_departures": 21,
+  "stream_departures": 21,
+  "spark_application_id": "app-20261208163543-0019",
+  "flink_job_id": "563bdfd908d8400f79eb97b3b345b0de",
+  "checksums": {
+    "cohort.csv": "2dffb45d0ecba4b365ef19ac67353d79ddca86a63c1941f0751fe46e8b37c5af"
+  },
+  "revision": "94e86b76d3009a0c61e8b201f4ab102cb22a004d",
+  "clean_path": "hdfs://namenode:9000/bike/runs/c1-july08-batch/cleaned-fixture",
+  "input_start": {
+    "0": 220
+  },
+  "input_stop": {
+    "0": 262
+  }
+}

@@ -139,6 +139,7 @@ def main():
                 spark_application_id=spark.sparkContext.applicationId,
                 flink_job_id=plan["job_id"],
                 checksums=batch["checksums"],
+                completed_at=datetime.now(timezone.utc).isoformat(),
                 revision=REVISION,
                 clean_path=batch["outputs"]["clean"],
                 input_start=plan["start"],

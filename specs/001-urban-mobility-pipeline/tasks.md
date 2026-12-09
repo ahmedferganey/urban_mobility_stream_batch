@@ -77,9 +77,9 @@ P1. Independently compare six known stations with 21 departures. Require 6/6 mat
 
 P2. Verify 42 events for 21 fixture rides, the 120→60-minute demo, and traceable submission evidence. Full-data execution tasks require actual run artifacts.
 
-- [ ] T045 [US4] Write evidence and package acceptance tests in tests/integration/test_reporting.py for missing values, measured zero, mixed passes, duplicate deliveries and absent ZIP contents.
-- [ ] T046 [US4] Implement deduplicated exports and eleven-field JSON/Markdown fingerprint in src/reporting/evidence.py and scripts/export-evidence.sh with typed statuses and artifact lineage.
-- [ ] T047 [US4] Implement ZIP inventory validation and assembly in src/reporting/package.py and scripts/package-submission.sh including all five assignment components.
+- [X] T045 [US4] Write evidence and package acceptance tests in tests/integration/test_reporting.py for missing values, measured zero, mixed passes, duplicate deliveries and absent ZIP contents.
+- [X] T046 [US4] Implement deduplicated exports and eleven-field JSON/Markdown fingerprint in src/reporting/evidence.py and scripts/export-evidence.sh with typed statuses and artifact lineage.
+- [X] T047 [US4] Implement ZIP inventory validation and assembly in src/reporting/package.py and scripts/package-submission.sh including all five assignment components.
 - [ ] T048 [P] [US4] Write reproducible Compose deployment instructions, Standalone justification, resources, restart and recovery commands in docs/deployment.md for DEL-01.
 - [ ] T049 [P] [US4] Write demo instructions and architecture flow in docs/demo.md and docs/architecture.md for DEMO-01 and DEL-04.
 - [ ] T050 [US4] Run the quickstart fixture and changed-overdue-duration demo and preserve both configurations and predicted outputs in reports/fixture-demo/.

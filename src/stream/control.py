@@ -5,6 +5,7 @@ import base64
 import json
 import os
 import time
+from datetime import datetime, timezone
 from urllib.request import urlopen
 from pathlib import Path
 from uuid import uuid4
@@ -121,6 +122,7 @@ def finish(a):
                             f.write(json.dumps(value, sort_keys=True) + "\n")
                             counts[topic] += 1
                 plan.update(
+                    completed_at=datetime.now(timezone.utc).isoformat(),
                     counts=counts,
                     exports=str(export.relative_to(ROOT / plan["run_id"])),
                 )

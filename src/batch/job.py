@@ -1,4 +1,5 @@
 import csv
+from datetime import datetime, timezone
 import json
 
 from pyspark.sql import functions as F
@@ -58,6 +59,7 @@ def run():
         clean = spark.read.schema(retained.schema).parquet(clean_path)
         if clean.count() != totals["kept"]:
             raise ValueError("clean readback count mismatch")
+        totals["distinct_start_stations"] = clean.select("start_station_id").distinct().count()
         quality = [
             (kind, name, totals[kind + "_" + name])
             for kind in ("exclusive", "independent")
@@ -124,6 +126,7 @@ def run():
             "batch",
             dict(
                 dataset=load["dataset"],
+                completed_at=datetime.now(timezone.utc).isoformat(),
                 revision=REVISION,
                 settings={
                     "timezone": "America/New_York",
