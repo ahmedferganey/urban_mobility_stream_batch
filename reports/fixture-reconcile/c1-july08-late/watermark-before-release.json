@@ -1,0 +1,9 @@
+{
+  "job_id": "1c934d8e2b02f629fff510a16cc14a4c",
+  "metrics": [
+    {
+      "id": "currentInputWatermark",
+      "value": "1751977170000"
+    }
+  ]
+}

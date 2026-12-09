@@ -1,0 +1,15 @@
+{
+  "partition": 0,
+  "offset": 40,
+  "value": {
+    "ride_id": "F0",
+    "rideable_type": "classic_bike",
+    "member_casual": "member",
+    "station_id": "F",
+    "event_time": "2025-07-08T12:01:00.000000Z",
+    "event_type": "TRIP_START",
+    "schema_version": 1,
+    "run_id": "c1-july08-late",
+    "event_id": "F0:TRIP_START"
+  }
+}

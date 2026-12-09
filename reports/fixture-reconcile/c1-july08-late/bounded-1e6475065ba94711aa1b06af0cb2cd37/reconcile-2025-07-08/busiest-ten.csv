@@ -1,0 +1,7 @@
+station_id,batch_departures,stream_departures,difference,exact_match
+A,6,6,0,True
+B,5,5,0,True
+C,4,4,0,True
+D,3,3,0,True
+E,2,2,0,True
+F,1,0,-1,False

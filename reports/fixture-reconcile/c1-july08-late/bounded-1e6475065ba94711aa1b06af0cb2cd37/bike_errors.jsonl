@@ -1,0 +1,1 @@
+{"event_id": "F0:TRIP_START", "offset": 40, "partition": 0, "pass_id": "bounded-1e6475065ba94711aa1b06af0cb2cd37", "reason": "late", "run_id": "c1-july08-late", "schema_version": 1, "source_key_hex": "46", "stage": "ingress", "watermark": 1751977170000}

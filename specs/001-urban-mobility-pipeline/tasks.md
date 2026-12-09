@@ -67,11 +67,11 @@ P1. Independently verify event order, exact sliding boundaries, suppression, dea
 
 P1. Independently compare six known stations with 21 departures. Require 6/6 matches, then 5/6 with a deliberate late exclusion.
 
-- [ ] T040 [US3] Create expected complete and deliberately mismatched day inputs in tests/fixtures/reconcile/ including the station outside top five.
-- [ ] T041 [US3] Write comparison tests in tests/integration/test_reconcile.py for overlapping overcount, partial exports, empty populations, incompatible windows and New York day boundaries.
-- [ ] T042 [US3] Implement complete bounded-pass validation and disjoint all-station window selection in src/reconcile/inputs.py for C1.
-- [ ] T043 [US3] Implement Spark daily counts, full outer comparison, signed differences, exact percentage, busiest ten and evidence-linked discrepancy accounting in src/reconcile/job.py.
-- [ ] T044 [US3] Expose the comparison through scripts/reconcile.sh and run both six-station scenarios, preserving results in reports/fixture-reconcile/.
+- [X] T040 [US3] Create expected complete and deliberately mismatched day inputs in tests/fixtures/reconcile/ including the station outside top five.
+- [X] T041 [US3] Write comparison tests in tests/integration/test_reconcile.py for overlapping overcount, partial exports, empty populations, incompatible windows and New York day boundaries.
+- [X] T042 [US3] Implement complete bounded-pass validation and disjoint all-station window selection in src/reconcile/inputs.py for C1.
+- [X] T043 [US3] Implement Spark daily counts, full outer comparison, signed differences, exact percentage, busiest ten and evidence-linked discrepancy accounting in src/reconcile/job.py.
+- [X] T044 [US3] Expose the comparison through scripts/reconcile.sh and run both six-station scenarios, preserving results in reports/fixture-reconcile/.
 
 ## Phase 6 — Reproduce, demonstrate and submit
 

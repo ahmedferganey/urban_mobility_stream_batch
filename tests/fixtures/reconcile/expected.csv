@@ -1,0 +1,7 @@
+station_id,batch,complete,late
+A,6,6,6
+B,5,5,5
+C,4,4,4
+D,3,3,3
+E,2,2,2
+F,1,1,0

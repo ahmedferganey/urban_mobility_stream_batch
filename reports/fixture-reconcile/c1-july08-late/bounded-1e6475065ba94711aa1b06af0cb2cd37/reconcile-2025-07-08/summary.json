@@ -1,0 +1,32 @@
+{
+  "run_id": "c1-july08-late",
+  "pass_id": "bounded-1e6475065ba94711aa1b06af0cb2cd37",
+  "batch_run_id": "c1-july08-batch",
+  "dataset": "fault-injection",
+  "local_date": "2025-07-08",
+  "timezone": "America/New_York",
+  "start_utc": "2025-07-08T04:00:00+00:00",
+  "end_utc": "2025-07-09T04:00:00+00:00",
+  "window_minutes": 15,
+  "slide_minutes": 5,
+  "intervals": 96,
+  "units": "departures",
+  "compared": 6,
+  "matched": 5,
+  "exact_percentage": 83.33333333333333,
+  "batch_departures": 21,
+  "stream_departures": 20,
+  "spark_application_id": "app-20261208163652-0020",
+  "flink_job_id": "1c934d8e2b02f629fff510a16cc14a4c",
+  "checksums": {
+    "cohort.csv": "2dffb45d0ecba4b365ef19ac67353d79ddca86a63c1941f0751fe46e8b37c5af"
+  },
+  "revision": "94e86b76d3009a0c61e8b201f4ab102cb22a004d",
+  "clean_path": "hdfs://namenode:9000/bike/runs/c1-july08-batch/cleaned-fixture",
+  "input_start": {
+    "0": 0
+  },
+  "input_stop": {
+    "0": 42
+  }
+}

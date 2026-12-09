@@ -9,7 +9,11 @@ from common.runs import publish
 
 run = sys.argv[1]
 spark = session("stream-test-cohort")
-path = Path("/workspace/tests/fixtures/stream/cohort.csv")
+path = (
+    Path(sys.argv[2])
+    if len(sys.argv) > 2
+    else Path("/workspace/tests/fixtures/stream/cohort.csv")
+)
 rows = spark.read.option("header", True).csv("file://" + str(path))
 for field, kind in [
     ("trip_date", "date"),
