@@ -1,0 +1,1 @@
+{"checksums": {"cohort.csv": "81e6add9dfeaf74098d4741857c456499f1b3596d5f61ef55d84fc100e8184d8"}, "dataset": "fixture", "outputs": {"clean": "hdfs://namenode:9000/bike/runs/demo-t050-20261209T175646Z/cleaned-fixture"}, "revision": "686045903b9e06918e7635af26e82e3362b5fa29", "run_id": "demo-t050-20261209T175646Z", "settings": {}, "stage": "batch"}

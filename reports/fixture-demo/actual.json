@@ -1,0 +1,72 @@
+{
+  "run_id": "demo-t050-20261209T175646Z-unpaced",
+  "batch_run_id": "demo-t050-20261209T175646Z",
+  "topic": "bike_events",
+  "start": {
+    "0": 262
+  },
+  "stop": {
+    "0": 268
+  },
+  "acknowledged": 6,
+  "passes": [
+    {
+      "pass_id": "bounded-ea3937f631204c6cb6703ce2cb349712",
+      "job_id": "59104e6ee2057bf2a13612e8571a24a4",
+      "settings": {
+        "checkpoint_interval_ms": 10000,
+        "demand_slide_minutes": 5,
+        "demand_window_minutes": 15,
+        "drain_threshold": -10,
+        "netflow_window_minutes": 30,
+        "overdue_minutes": 120,
+        "recovery_threshold": 0,
+        "watermark_seconds": 30
+      },
+      "alerts": [],
+      "unique_input_departures": 3,
+      "departures_by_station": {
+        "A": 1,
+        "C": 1,
+        "E": 1
+      },
+      "station_window_rows": 9,
+      "window_contributions": 9
+    },
+    {
+      "pass_id": "bounded-7801d114fbb644209ceb935fb44c5bd5",
+      "job_id": "511de8736e318c2903f6c34c88b9383d",
+      "settings": {
+        "checkpoint_interval_ms": 10000,
+        "demand_slide_minutes": 5,
+        "demand_window_minutes": 15,
+        "drain_threshold": -10,
+        "netflow_window_minutes": 30,
+        "overdue_minutes": 2,
+        "recovery_threshold": 0,
+        "watermark_seconds": 30
+      },
+      "alerts": [
+        {
+          "alert_id": "overdue:a:1752465480000000",
+          "alert_type": "OVERDUE_TRIP",
+          "deadline": "2025-07-14T04:00:00.000000Z",
+          "pass_id": "bounded-7801d114fbb644209ceb935fb44c5bd5",
+          "ride_id": "a",
+          "run_id": "demo-t050-20261209T175646Z-unpaced",
+          "schema_version": 1,
+          "start_station_id": "A",
+          "started_at": "2025-07-14T03:58:00.000000Z"
+        }
+      ],
+      "unique_input_departures": 3,
+      "departures_by_station": {
+        "A": 1,
+        "C": 1,
+        "E": 1
+      },
+      "station_window_rows": 9,
+      "window_contributions": 9
+    }
+  ]
+}

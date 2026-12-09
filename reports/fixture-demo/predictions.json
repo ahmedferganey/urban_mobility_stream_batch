@@ -1,0 +1,9 @@
+{
+  "input": "tests/fixtures/stream/cohort.csv",
+  "selected_ride_minutes": {"a": 5, "b": 1, "c": 1},
+  "input_events": 6,
+  "runs": [{"overdue_minutes": 120, "overdue_rides": []}, {"overdue_minutes": 2, "overdue_rides": ["a"]}],
+  "changed_deadline_utc": "2025-07-14T04:00:00.000000Z",
+  "departures_by_station": {"A": 1, "C": 1, "E": 1},
+  "overlapping_window_contributions": 9
+}
